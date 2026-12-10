@@ -1,6 +1,6 @@
 local args = {...}
 local cmd = args[1]
-local dir = "/./bin/eliot-packmang/"
+local dir = "/./bin/epm/"
 
 if not cmd then
   cmd = "help"
