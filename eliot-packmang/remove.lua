@@ -5,7 +5,7 @@ local args = {...}
 local pkg = args[1]
 
 if not pkg then
-  print("Usage: eliot remove <package>")
+  print("Usage: epm remove <package>")
   return
 end
 
