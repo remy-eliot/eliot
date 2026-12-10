@@ -1,6 +1,6 @@
 local args = {...}
 local cmd = args[1]
-local dir = "/./bin/epm/"
+local dir = "/./bin/epm-cmd/"
 
 if not cmd then
   cmd = "help"

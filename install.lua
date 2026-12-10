@@ -4,8 +4,8 @@ local computer = computer or require("computer")
 local repo = "remy-eliot/eliot"
 local branch = "main"
 local target = "/./bin/"
-local folder = "epm/"
-local single = "epm.lua"
+local folder = "epm-cmd/"
+local single = "epm"
 
 local netAddr = component.list("internet")()
 if not netAddr then
