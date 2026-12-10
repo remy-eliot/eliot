@@ -4,8 +4,8 @@ local computer = computer or require("computer")
 local repo = "remy-eliot/eliot"
 local branch = "main"
 local target = "/./bin/"
-local folder = "eliot-packmang/"
-local single = "eliot.lua"
+local folder = "epm/"
+local single = "epm.lua"
 
 local netAddr = component.list("internet")()
 if not netAddr then
@@ -91,4 +91,4 @@ for _, path in ipairs(files) do
   end
 end
 
-print("Done. Try: eliot help")
+print("Done. Try: epm help")
