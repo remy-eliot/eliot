@@ -5,7 +5,7 @@ local args = {...}
 local pkg = args[1]
 
 if not pkg then
-  print("Usage: eliot install <package>")
+  print("Usage: epm install <package>")
   return
 end
 
