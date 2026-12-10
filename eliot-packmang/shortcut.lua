@@ -6,8 +6,8 @@ local action = args[1]
 local pkg = args[2]
 
 if action ~= "add" and action ~= "remove" or not pkg then
-  print("Usage: eliot shortcut add <package>")
-  print("       eliot shortcut remove <package>")
+  print("Usage: epm shortcut add <package>")
+  print("       epm shortcut remove <package>")
   return
 end
 
@@ -67,7 +67,7 @@ else
   end
   local data = readAll(link)
   if not data or not data:find(main, 1, true) then
-    print(link .. " is not an eliot shortcut")
+    print(link .. " is not an epm shortcut")
     return
   end
   if fs.remove(link) then
